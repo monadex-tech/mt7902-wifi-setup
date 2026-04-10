@@ -1,0 +1,34 @@
+# Build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+*.markers
+.tmp_versions/
+Module.symvers
+modules.order
+
+# DKMS
+dkms.conf.bak
+
+# Editor files
+*~
+.*.swp
+.*.swo
+*.bak
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+mt7902-diag.txt
+
+# Temporary files
+/tmp/
+mt7902-driver/src/
